@@ -220,6 +220,48 @@
 					}
 				},
 				{
+					"filename": "mascot_smile.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 184,
+						"h": 217
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 184,
+						"h": 217
+					},
+					"frame": {
+						"x": 670,
+						"y": 512,
+						"w": 184,
+						"h": 217
+					}
+				},
+				{
+					"filename": "mascot_win_01.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 168,
+						"h": 202
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 168,
+						"h": 202
+					},
+					"frame": {
+						"x": 858,
+						"y": 512,
+						"w": 168,
+						"h": 202
+					}
+				},
+				{
 					"filename": "ui_back.png",
 					"rotated": false,
 					"trimmed": false,
@@ -234,8 +276,8 @@
 						"h": 88
 					},
 					"frame": {
-						"x": 670,
-						"y": 352,
+						"x": 1030,
+						"y": 512,
 						"w": 88,
 						"h": 88
 					}
@@ -255,8 +297,8 @@
 						"h": 88
 					},
 					"frame": {
-						"x": 670,
-						"y": 444,
+						"x": 1030,
+						"y": 604,
 						"w": 88,
 						"h": 88
 					}
@@ -276,8 +318,8 @@
 						"h": 64
 					},
 					"frame": {
-						"x": 670,
-						"y": 536,
+						"x": 1030,
+						"y": 696,
 						"w": 64,
 						"h": 64
 					}
