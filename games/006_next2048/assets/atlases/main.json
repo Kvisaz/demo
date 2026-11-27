@@ -5,7 +5,7 @@
 			"format": "RGBA8888",
 			"size": {
 				"w": 1123,
-				"h": 860
+				"h": 1081
 			},
 			"scale": 1,
 			"frames": [
@@ -220,6 +220,27 @@
 					}
 				},
 				{
+					"filename": "mascot_laugh.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 225,
+						"h": 219
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 225,
+						"h": 219
+					},
+					"frame": {
+						"x": 670,
+						"y": 512,
+						"w": 225,
+						"h": 219
+					}
+				},
+				{
 					"filename": "mascot_smile.png",
 					"rotated": false,
 					"trimmed": false,
@@ -234,10 +255,52 @@
 						"h": 217
 					},
 					"frame": {
-						"x": 670,
+						"x": 899,
 						"y": 512,
 						"w": 184,
 						"h": 217
+					}
+				},
+				{
+					"filename": "mascot_wow_01.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 186,
+						"h": 217
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 186,
+						"h": 217
+					},
+					"frame": {
+						"x": 2,
+						"y": 862,
+						"w": 186,
+						"h": 217
+					}
+				},
+				{
+					"filename": "mascot_win_04.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 194,
+						"h": 208
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 194,
+						"h": 208
+					},
+					"frame": {
+						"x": 192,
+						"y": 862,
+						"w": 194,
+						"h": 208
 					}
 				},
 				{
@@ -255,8 +318,8 @@
 						"h": 202
 					},
 					"frame": {
-						"x": 858,
-						"y": 512,
+						"x": 390,
+						"y": 862,
 						"w": 168,
 						"h": 202
 					}
@@ -276,8 +339,8 @@
 						"h": 88
 					},
 					"frame": {
-						"x": 1030,
-						"y": 512,
+						"x": 670,
+						"y": 352,
 						"w": 88,
 						"h": 88
 					}
@@ -297,8 +360,8 @@
 						"h": 88
 					},
 					"frame": {
-						"x": 1030,
-						"y": 604,
+						"x": 562,
+						"y": 862,
 						"w": 88,
 						"h": 88
 					}
@@ -318,8 +381,8 @@
 						"h": 64
 					},
 					"frame": {
-						"x": 1030,
-						"y": 696,
+						"x": 670,
+						"y": 444,
 						"w": 64,
 						"h": 64
 					}
