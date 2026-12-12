@@ -4,11 +4,32 @@
 			"image": "main.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 221,
-				"h": 336
+				"w": 564,
+				"h": 464
 			},
 			"scale": 1,
 			"frames": [
+				{
+					"filename": "mascot-02.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 339,
+						"h": 460
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 339,
+						"h": 460
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 339,
+						"h": 460
+					}
+				},
 				{
 					"filename": "cauldron-01.png",
 					"rotated": false,
@@ -24,7 +45,7 @@
 						"h": 208
 					},
 					"frame": {
-						"x": 2,
+						"x": 345,
 						"y": 2,
 						"w": 217,
 						"h": 208
@@ -45,7 +66,7 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 2,
+						"x": 345,
 						"y": 214,
 						"w": 120,
 						"h": 120
