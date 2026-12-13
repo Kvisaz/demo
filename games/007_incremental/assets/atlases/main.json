@@ -4,11 +4,53 @@
 			"image": "main.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 564,
-				"h": 464
+				"w": 1019,
+				"h": 1426
 			},
 			"scale": 1,
 			"frames": [
+				{
+					"filename": "cauldron-black.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1015,
+						"h": 762
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1015,
+						"h": 762
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 1015,
+						"h": 762
+					}
+				},
+				{
+					"filename": "fireplace-01-var2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 512,
+						"h": 192
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 512,
+						"h": 192
+					},
+					"frame": {
+						"x": 2,
+						"y": 768,
+						"w": 512,
+						"h": 192
+					}
+				},
 				{
 					"filename": "mascot-02.png",
 					"rotated": false,
@@ -25,30 +67,30 @@
 					},
 					"frame": {
 						"x": 2,
-						"y": 2,
+						"y": 964,
 						"w": 339,
 						"h": 460
 					}
 				},
 				{
-					"filename": "cauldron-01.png",
+					"filename": "fireplace-wood-step-03.png",
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 217,
-						"h": 208
+						"w": 242,
+						"h": 62
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 217,
-						"h": 208
+						"w": 242,
+						"h": 62
 					},
 					"frame": {
-						"x": 345,
-						"y": 2,
-						"w": 217,
-						"h": 208
+						"x": 518,
+						"y": 768,
+						"w": 242,
+						"h": 62
 					}
 				},
 				{
@@ -66,8 +108,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 345,
-						"y": 214,
+						"x": 764,
+						"y": 768,
 						"w": 120,
 						"h": 120
 					}
