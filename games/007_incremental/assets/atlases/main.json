@@ -4,8 +4,8 @@
 			"image": "main.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 1019,
-				"h": 1426
+				"w": 1535,
+				"h": 1193
 			},
 			"scale": 1,
 			"frames": [
@@ -31,6 +31,27 @@
 					}
 				},
 				{
+					"filename": "ui-dialog-bg-1.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 621,
+						"h": 423
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 621,
+						"h": 423
+					},
+					"frame": {
+						"x": 2,
+						"y": 768,
+						"w": 621,
+						"h": 423
+					}
+				},
+				{
 					"filename": "fireplace-01-var2.png",
 					"rotated": false,
 					"trimmed": false,
@@ -45,8 +66,8 @@
 						"h": 192
 					},
 					"frame": {
-						"x": 2,
-						"y": 768,
+						"x": 1021,
+						"y": 2,
 						"w": 512,
 						"h": 192
 					}
@@ -66,10 +87,31 @@
 						"h": 460
 					},
 					"frame": {
-						"x": 2,
-						"y": 964,
+						"x": 1021,
+						"y": 198,
 						"w": 339,
 						"h": 460
+					}
+				},
+				{
+					"filename": "ui-bg-button-5.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 278,
+						"h": 79
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 278,
+						"h": 79
+					},
+					"frame": {
+						"x": 1021,
+						"y": 662,
+						"w": 278,
+						"h": 79
 					}
 				},
 				{
@@ -87,8 +129,8 @@
 						"h": 62
 					},
 					"frame": {
-						"x": 518,
-						"y": 768,
+						"x": 1021,
+						"y": 745,
 						"w": 242,
 						"h": 62
 					}
@@ -108,8 +150,8 @@
 						"h": 120
 					},
 					"frame": {
-						"x": 764,
-						"y": 768,
+						"x": 1364,
+						"y": 198,
 						"w": 120,
 						"h": 120
 					}
