@@ -1,0 +1,1237 @@
+{
+	"textures": [
+		{
+			"image": "alchemy.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1317,
+				"h": 1192
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "skill-scroll.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 740,
+						"h": 266
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 740,
+						"h": 266
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 740,
+						"h": 266
+					}
+				},
+				{
+					"filename": "sale-scroll.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 630,
+						"h": 110
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 630,
+						"h": 110
+					},
+					"frame": {
+						"x": 2,
+						"y": 272,
+						"w": 630,
+						"h": 110
+					}
+				},
+				{
+					"filename": "gold-board.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 600,
+						"h": 153
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 600,
+						"h": 153
+					},
+					"frame": {
+						"x": 2,
+						"y": 386,
+						"w": 600,
+						"h": 153
+					}
+				},
+				{
+					"filename": "guild-sign-en.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 520,
+						"h": 168
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 520,
+						"h": 168
+					},
+					"frame": {
+						"x": 2,
+						"y": 543,
+						"w": 520,
+						"h": 168
+					}
+				},
+				{
+					"filename": "guild-sign-ru.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 520,
+						"h": 168
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 520,
+						"h": 168
+					},
+					"frame": {
+						"x": 2,
+						"y": 715,
+						"w": 520,
+						"h": 168
+					}
+				},
+				{
+					"filename": "medallion-bronze.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 195,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 195,
+						"h": 196
+					},
+					"frame": {
+						"x": 526,
+						"y": 543,
+						"w": 195,
+						"h": 196
+					}
+				},
+				{
+					"filename": "medallion-gold.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 195,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 195,
+						"h": 196
+					},
+					"frame": {
+						"x": 746,
+						"y": 2,
+						"w": 195,
+						"h": 196
+					}
+				},
+				{
+					"filename": "medallion-green.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 195,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 195,
+						"h": 196
+					},
+					"frame": {
+						"x": 746,
+						"y": 202,
+						"w": 195,
+						"h": 196
+					}
+				},
+				{
+					"filename": "medallion-silver.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 196,
+						"h": 196
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 196,
+						"h": 196
+					},
+					"frame": {
+						"x": 725,
+						"y": 402,
+						"w": 196,
+						"h": 196
+					}
+				},
+				{
+					"filename": "gold-coin.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 146,
+						"h": 148
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 146,
+						"h": 148
+					},
+					"frame": {
+						"x": 725,
+						"y": 602,
+						"w": 146,
+						"h": 148
+					}
+				},
+				{
+					"filename": "gold-pouch.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 131,
+						"h": 132
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 131,
+						"h": 132
+					},
+					"frame": {
+						"x": 526,
+						"y": 743,
+						"w": 131,
+						"h": 132
+					}
+				},
+				{
+					"filename": "skill-auto.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 127
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 127
+					},
+					"frame": {
+						"x": 661,
+						"y": 754,
+						"w": 128,
+						"h": 127
+					}
+				},
+				{
+					"filename": "skill-auto2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 81,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 81,
+						"h": 128
+					},
+					"frame": {
+						"x": 793,
+						"y": 754,
+						"w": 81,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-cat.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 113
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 113
+					},
+					"frame": {
+						"x": 2,
+						"y": 887,
+						"w": 128,
+						"h": 113
+					}
+				},
+				{
+					"filename": "skill-cat2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 128
+					},
+					"frame": {
+						"x": 606,
+						"y": 386,
+						"w": 104,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-cat3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 106,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 106,
+						"h": 128
+					},
+					"frame": {
+						"x": 945,
+						"y": 2,
+						"w": 106,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-cat4.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 84
+					},
+					"frame": {
+						"x": 526,
+						"y": 879,
+						"w": 128,
+						"h": 84
+					}
+				},
+				{
+					"filename": "skill-chain.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 74
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 74
+					},
+					"frame": {
+						"x": 658,
+						"y": 885,
+						"w": 128,
+						"h": 74
+					}
+				},
+				{
+					"filename": "skill-click.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 72
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 72
+					},
+					"frame": {
+						"x": 134,
+						"y": 887,
+						"w": 128,
+						"h": 72
+					}
+				},
+				{
+					"filename": "skill-double.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 110,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 110,
+						"h": 128
+					},
+					"frame": {
+						"x": 925,
+						"y": 402,
+						"w": 110,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-double2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 117,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 117,
+						"h": 128
+					},
+					"frame": {
+						"x": 925,
+						"y": 534,
+						"w": 117,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-double3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 109,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 109,
+						"h": 128
+					},
+					"frame": {
+						"x": 878,
+						"y": 666,
+						"w": 109,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-echo.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 78
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 78
+					},
+					"frame": {
+						"x": 266,
+						"y": 887,
+						"w": 128,
+						"h": 78
+					}
+				},
+				{
+					"filename": "skill-extra.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 128
+					},
+					"frame": {
+						"x": 878,
+						"y": 798,
+						"w": 121,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-flock.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 93
+					},
+					"frame": {
+						"x": 134,
+						"y": 963,
+						"w": 128,
+						"h": 93
+					}
+				},
+				{
+					"filename": "skill-focus-auto.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 117
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 117
+					},
+					"frame": {
+						"x": 266,
+						"y": 969,
+						"w": 128,
+						"h": 117
+					}
+				},
+				{
+					"filename": "skill-focus-hand.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 121,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 121,
+						"h": 128
+					},
+					"frame": {
+						"x": 398,
+						"y": 967,
+						"w": 121,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-focus-luck.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 79,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 79,
+						"h": 128
+					},
+					"frame": {
+						"x": 523,
+						"y": 967,
+						"w": 79,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-fortune.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 112
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 112
+					},
+					"frame": {
+						"x": 606,
+						"y": 967,
+						"w": 128,
+						"h": 112
+					}
+				},
+				{
+					"filename": "skill-frog.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 94
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 94
+					},
+					"frame": {
+						"x": 738,
+						"y": 963,
+						"w": 128,
+						"h": 94
+					}
+				},
+				{
+					"filename": "skill-frog2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 116
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 116
+					},
+					"frame": {
+						"x": 870,
+						"y": 930,
+						"w": 128,
+						"h": 116
+					}
+				},
+				{
+					"filename": "skill-frog3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 97
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 97
+					},
+					"frame": {
+						"x": 1055,
+						"y": 2,
+						"w": 128,
+						"h": 97
+					}
+				},
+				{
+					"filename": "skill-frog4.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 128
+					},
+					"frame": {
+						"x": 991,
+						"y": 666,
+						"w": 104,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-goal.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 96,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 96,
+						"h": 128
+					},
+					"frame": {
+						"x": 1055,
+						"y": 103,
+						"w": 96,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-heat.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 110,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 110,
+						"h": 128
+					},
+					"frame": {
+						"x": 1046,
+						"y": 235,
+						"w": 110,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-jack.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 126
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 126
+					},
+					"frame": {
+						"x": 1046,
+						"y": 367,
+						"w": 128,
+						"h": 126
+					}
+				},
+				{
+					"filename": "skill-jack2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 122
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 122
+					},
+					"frame": {
+						"x": 1046,
+						"y": 497,
+						"w": 128,
+						"h": 122
+					}
+				},
+				{
+					"filename": "skill-legend.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 94,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 94,
+						"h": 128
+					},
+					"frame": {
+						"x": 945,
+						"y": 134,
+						"w": 94,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-legend2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 117,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 117,
+						"h": 128
+					},
+					"frame": {
+						"x": 1002,
+						"y": 930,
+						"w": 117,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-luck.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 113,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 113,
+						"h": 128
+					},
+					"frame": {
+						"x": 1003,
+						"y": 798,
+						"w": 113,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-luck2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 104
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 104
+					},
+					"frame": {
+						"x": 2,
+						"y": 1004,
+						"w": 128,
+						"h": 104
+					}
+				},
+				{
+					"filename": "skill-luck3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 104
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 104
+					},
+					"frame": {
+						"x": 870,
+						"y": 1050,
+						"w": 128,
+						"h": 104
+					}
+				},
+				{
+					"filename": "skill-manual.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 118
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 118
+					},
+					"frame": {
+						"x": 134,
+						"y": 1060,
+						"w": 128,
+						"h": 118
+					}
+				},
+				{
+					"filename": "skill-pair.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 91,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 91,
+						"h": 128
+					},
+					"frame": {
+						"x": 945,
+						"y": 266,
+						"w": 91,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-pot.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 105
+					},
+					"frame": {
+						"x": 738,
+						"y": 1061,
+						"w": 128,
+						"h": 105
+					}
+				},
+				{
+					"filename": "skill-price.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 98
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 98
+					},
+					"frame": {
+						"x": 266,
+						"y": 1090,
+						"w": 128,
+						"h": 98
+					}
+				},
+				{
+					"filename": "skill-price2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 127,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 127,
+						"h": 128
+					},
+					"frame": {
+						"x": 1002,
+						"y": 1062,
+						"w": 127,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-price3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 127
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 127
+					},
+					"frame": {
+						"x": 1187,
+						"y": 2,
+						"w": 128,
+						"h": 127
+					}
+				},
+				{
+					"filename": "skill-raven.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 105
+					},
+					"frame": {
+						"x": 606,
+						"y": 1083,
+						"w": 128,
+						"h": 105
+					}
+				},
+				{
+					"filename": "skill-raven2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 118,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 118,
+						"h": 128
+					},
+					"frame": {
+						"x": 1178,
+						"y": 133,
+						"w": 118,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-raven3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 96
+					},
+					"frame": {
+						"x": 1160,
+						"y": 265,
+						"w": 128,
+						"h": 96
+					}
+				},
+				{
+					"filename": "skill-raven4.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 123,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 123,
+						"h": 128
+					},
+					"frame": {
+						"x": 1178,
+						"y": 365,
+						"w": 123,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-strong.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 90,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 90,
+						"h": 128
+					},
+					"frame": {
+						"x": 1099,
+						"y": 623,
+						"w": 90,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-team.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 125,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 125,
+						"h": 128
+					},
+					"frame": {
+						"x": 1120,
+						"y": 755,
+						"w": 125,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-touch.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 73,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 73,
+						"h": 128
+					},
+					"frame": {
+						"x": 1123,
+						"y": 887,
+						"w": 73,
+						"h": 128
+					}
+				},
+				{
+					"filename": "skill-transmute.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 107
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 107
+					},
+					"frame": {
+						"x": 1178,
+						"y": 497,
+						"w": 128,
+						"h": 107
+					}
+				},
+				{
+					"filename": "skill-seal.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 112
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 112
+					},
+					"frame": {
+						"x": 1200,
+						"y": 887,
+						"w": 93,
+						"h": 112
+					}
+				},
+				{
+					"filename": "skill-lock.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 61,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 61,
+						"h": 80
+					},
+					"frame": {
+						"x": 1249,
+						"y": 608,
+						"w": 61,
+						"h": 80
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}
