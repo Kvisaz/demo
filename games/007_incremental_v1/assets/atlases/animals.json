@@ -1,0 +1,82 @@
+{
+	"textures": [
+		{
+			"image": "animals.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 3076,
+				"h": 3516
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "cat-idle.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 3072,
+						"h": 2048
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 3072,
+						"h": 2048
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 3072,
+						"h": 2048
+					}
+				},
+				{
+					"filename": "raven-idle.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 2496,
+						"h": 784
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 2496,
+						"h": 784
+					},
+					"frame": {
+						"x": 2,
+						"y": 2054,
+						"w": 2496,
+						"h": 784
+					}
+				},
+				{
+					"filename": "frog-idle.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 2304,
+						"h": 672
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 2304,
+						"h": 672
+					},
+					"frame": {
+						"x": 2,
+						"y": 2842,
+						"w": 2304,
+						"h": 672
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}

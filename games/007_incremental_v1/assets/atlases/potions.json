@@ -1,0 +1,796 @@
+{
+	"textures": [
+		{
+			"image": "potions.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1752,
+				"h": 1860
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "potion-amphora-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-amphora-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 326,
+						"y": 2,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-crystal-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 2,
+						"y": 374,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-crystal-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 326,
+						"y": 374,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-drop-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 650,
+						"y": 2,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-drop-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 650,
+						"y": 374,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-essence-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 2,
+						"y": 746,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-essence-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 326,
+						"y": 746,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-heart-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 650,
+						"y": 746,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-heart-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 974,
+						"y": 2,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-jug-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 974,
+						"y": 374,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-jug-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 974,
+						"y": 746,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-mandrake-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 2,
+						"y": 1118,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-mandrake-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 326,
+						"y": 1118,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-moon-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 650,
+						"y": 1118,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-moon-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 974,
+						"y": 1118,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-reagent-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 1298,
+						"y": 2,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-reagent-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 1298,
+						"y": 374,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-seal-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 1298,
+						"y": 746,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-seal-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1118,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-smoke-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 2,
+						"y": 1490,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-smoke-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 326,
+						"y": 1490,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-sun-back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 650,
+						"y": 1490,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-sun-front.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 320,
+						"h": 368
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 320,
+						"h": 368
+					},
+					"frame": {
+						"x": 974,
+						"y": 1490,
+						"w": 320,
+						"h": 368
+					}
+				},
+				{
+					"filename": "potion-label-coin.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1490,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-label-gem.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1430,
+						"y": 1490,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-label-leaf.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1622,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-label-moon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1430,
+						"y": 1622,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-label-parchment.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1622,
+						"y": 2,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-label-wax.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 128,
+						"h": 128
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 128,
+						"h": 128
+					},
+					"frame": {
+						"x": 1622,
+						"y": 134,
+						"w": 128,
+						"h": 128
+					}
+				},
+				{
+					"filename": "potion-pendant-diamond.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1754,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-pendant-heart.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1366,
+						"y": 1754,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-pendant-leaf.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1434,
+						"y": 1754,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-pendant-moon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1502,
+						"y": 1754,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-pendant-seal.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1622,
+						"y": 266,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-pendant-star.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1622,
+						"y": 334,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "potion-cord.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 8,
+						"h": 2
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 8,
+						"h": 2
+					},
+					"frame": {
+						"x": 1298,
+						"y": 1822,
+						"w": 8,
+						"h": 2
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}
