@@ -1,0 +1,1405 @@
+{
+	"textures": [
+		{
+			"image": "symbols.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1431,
+				"h": 1272
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "icon-aer-air.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-ansae-twin-loops.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-anulus-curled-ring.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-aqua-curved-tail.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-aqua-water.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-arcus-peaked-arch.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-aster-eight-rays.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-aurum-gold.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-circuli-joined-circles.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-circuli-three-circles.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-circulus-vertical-split.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-coniunctio-sun-and-moon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-cornua-twin-horns.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-cranium-skull.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-crux-cross.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-crux-double-cross.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-crux-flared-cross.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-fulmen-lightning.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-gemini-double-ring.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-globus-crossed-orb.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-hamuli-twin-hooks.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-hasta-barbed-spear.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-hasta-hooked-spear.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-ignis-curled-fire.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-ignis-dotted-fire.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-ignis-fire.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-iuppiter-double-stem.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-iuppiter-open-hook.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-iuppiter-tin.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-luna-crossed-crescent.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-luna-dark-crescent.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-luna-moon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-malleus-hammer.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-mars-iron.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-mercurius-long-cross.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-mercurius-mercury.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-neptunus-neptune.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-numeri-paired-threes.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-oculus-eye-with-tail.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-orbis-ring-and-cross.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-pulvis-powder.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-quattuor-four-rings.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-ramus-arrow-branch.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-rhombi-linked-diamonds.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-rhombus-diamond.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-rota-four-spokes.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sagitta-bent-arrow.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sagitta-up-arrow.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sal-salt.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sal-thick-ring.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-saturnus-lead.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sol-sun.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 320,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-spira-spiral.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 479,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-stella-barred-star.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 638,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-sulphur-black-sulfur.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 797,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-summa-sum.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 956,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-taurus-bull.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 2,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-taurus-horned-rings.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 161,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-terra-earth.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 320,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-tria-three-diamonds.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 479,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-triangulum-three-rings.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 638,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-uranus-uranus.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 797,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-vas-open-v.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 956,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-vas-square-vessel.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1115,
+						"y": 1115,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-venus-copper.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1274,
+						"y": 2,
+						"w": 155,
+						"h": 155
+					}
+				},
+				{
+					"filename": "icon-virga-forked-bar.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 155
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 155
+					},
+					"frame": {
+						"x": 1274,
+						"y": 161,
+						"w": 155,
+						"h": 155
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}
